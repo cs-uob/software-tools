@@ -322,8 +322,9 @@ FROM Employee
   JOIN Invoice ON Customer.CustomerId = Invoice.CustomerId
 WHERE Customer.Country = 'France' 
 GROUP BY Customer.CustomerId, Employee.EmployeeId;
-
 ```
+
+Many of the questions in this week's lab will require a chain of joins like this. 
 
 ---
 
