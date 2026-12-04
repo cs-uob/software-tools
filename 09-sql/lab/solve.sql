@@ -36,7 +36,7 @@ FROM Elections.Party
   JOIN Elections.Candidate ON Elections.Party.id = Elections.Candidate.party
   JOIN Elections.Ward ON Elections.Candidate.ward = Elections.Ward.id
 WHERE Elections.Ward.name = 'Knowle' 
-ORDER BY Electinos.Candidate.votes DESC
+ORDER BY Elections.Candidate.votes DESC
 LIMIT 1;
 
 
@@ -318,7 +318,6 @@ FROM (
 	FROM gendercounts
 	WHERE gender = 0
 ) ON woccupation = moccupation;
-
 
 -- HC12: HC9, but with a row at the end for England as a whole 
 -- This requres a union again. To save repetition we can use a common table
